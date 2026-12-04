@@ -25,6 +25,10 @@
       --bg-cream: #F4F4F4; /* <-- Cambiado a un gris clarito muy elegante */     
       --white: #FFFFFF;
     }
+<<<<<<< HEAD
+=======
+    }
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
 
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
@@ -166,13 +170,25 @@
       background-color: var(--brown-dark);
     }
 
+<<<<<<< HEAD
     .grid-productos {
       display: grid;
+=======
+    /* --- REEMPLAZA ESTAS CLASES EN TU CSS --- */
+
+    .grid-productos {
+      display: grid;
+      /* Usa 2 columnas en celulares y ajusta el tamaño */
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
       grid-template-columns: repeat(2, 1fr); 
       gap: 15px;
       justify-content: center;
     }
 
+<<<<<<< HEAD
+=======
+    /* En pantallas más grandes (PC), mostramos 4 columnas */
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
     @media (min-width: 768px) {
       .grid-productos {
         grid-template-columns: repeat(4, 1fr);
@@ -181,6 +197,7 @@
     }
 
     .tarjeta {
+<<<<<<< HEAD
       background-color: transparent;
       border: none;
       border-radius: 0;
@@ -188,14 +205,30 @@
       padding: 0;
       text-align: left;
       box-shadow: none;
+=======
+      background-color: transparent; /* Quitamos el fondo blanco */
+      border: none; /* Quitamos el recuadro/borde */
+      border-radius: 0; /* Quitamos los bordes redondeados */
+      width: 100%; /* Ocupa el 100% de la columna */
+      padding: 0; /* Quitamos el relleno para que la foto llegue a los bordes */
+      text-align: left; /* Alineamos el texto a la izquierda como en tus referencias */
+      box-shadow: none; /* Quitamos la sombra */
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
     }
 
     .tarjeta img {
       width: 100%;
+<<<<<<< HEAD
       aspect-ratio: 3/4;
       height: auto;
       object-fit: cover;
       border-radius: 0;
+=======
+      aspect-ratio: 3/4; /* Le da esa forma rectangular vertical de moda */
+      height: auto;
+      object-fit: cover;
+      border-radius: 0; /* Foto con esquinas rectas */
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
       border: none;
       cursor: pointer;
       transition: opacity 0.2s ease;
@@ -206,6 +239,10 @@
     }
 
     .nombre-producto {
+<<<<<<< HEAD
+=======
+      /* Cambiamos a la fuente sin serif para que se vea más moderno y parecido a tus ejemplos */
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
       font-family: 'Plus Jakarta Sans', sans-serif; 
       font-size: 0.85em;
       font-weight: 600;
@@ -230,7 +267,11 @@
       color: var(--cream-light);
       text-decoration: none;
       padding: 10px 0;
+<<<<<<< HEAD
       border-radius: 0;
+=======
+      border-radius: 0; /* Botón con bordes rectos para acompañar el diseño */
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
       font-size: 0.75em;
       font-weight: 800;
       letter-spacing: 1px;
@@ -271,7 +312,11 @@
       left: 0;
       width: 100%;
       height: 100%;
+<<<<<<< HEAD
       background-color: rgba(56, 35, 18, 0.9);
+=======
+      background-color: rgba(56, 35, 18, 0.9); /* Fondo café semitransparente */
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
       justify-content: center;
       align-items: center;
       padding: 20px;
@@ -351,6 +396,7 @@
     <section id="destacados">
       <h2 class="titulo-seccion">combos & off</h2>
       <div class="grid-productos">
+<<<<<<< HEAD
 
         <div class="tarjeta">
           <img src="imagenes/wunbi/COMBO MULAN.jpg" alt="Combo Mulan - Collar + Aritos">
@@ -379,6 +425,8 @@
           <div class="precio">$17.550</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Corbatin%20Perlas%2010%25%20OFF" target="_blank">Pedir por WhatsApp</a>
         </div>
+=======
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
       
       </div>
     </section>
@@ -389,6 +437,7 @@
       <div class="grid-productos">
 
         <div class="tarjeta">
+<<<<<<< HEAD
           <img src="imagenes/wunbi/MOONLISHT BOHO.jpg" alt="Moonlight Boho">
           <div class="nombre-producto">Moonlight Boho</div>
           <div class="precio">$17.700</div>
@@ -414,11 +463,32 @@
           <div class="nombre-producto">Choker Fade</div>
           <div class="precio">$17.700</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Choker%20Fade" target="_blank">Pedir por WhatsApp</a>
+=======
+          <img src="imagenes/wunbi/CHOCKER BOHO.jpg" alt="Choker Boho">
+          <div class="nombre-producto">Choker Boho</div>
+          <div class="precio">$18.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20Choker%20Boho" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/CHOCKER DUO.jpg" alt="Choker duo">
+          <div class="nombre-producto">Choker Duo</div>
+          <div class="precio">$18.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20Choker%20duo" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/CHOCKER FADE.jpg" alt="Choker fade">
+          <div class="nombre-producto">Choker Fade</div>
+          <div class="precio">$18.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20Choker%20Fade" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
         <div class="tarjeta">
           <img src="imagenes/wunbi/CHOCKER HEART.jpg" alt="Choker Heart">
           <div class="nombre-producto">Choker Heart</div>
+<<<<<<< HEAD
           <div class="precio">$17.700</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Choker%20Heart" target="_blank">Pedir por WhatsApp</a>
         </div>
@@ -442,6 +512,17 @@
           <div class="nombre-producto">Chocker Star</div>
           <div class="precio">$15.900</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Chocker%20Star" target="_blank">Pedir por WhatsApp</a>
+=======
+          <div class="precio">$18.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20Choker%20Heart" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/CHOCKER SUMMER TRIP.jpg" alt="Choker summer trip">
+          <div class="nombre-producto">Choker Summer Trip</div>
+          <div class="precio">$18.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20Choker%20SummerTrip" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
       </div>
@@ -456,35 +537,55 @@
           <img src="imagenes/wunbi/PULSERA BOLIRAS ACQ.jpg" alt="Pulsera Bolitas Acero Quirurgico">
           <div class="nombre-producto">Pulsera Bolitas Acero Quirurgico</div>
           <div class="precio">$9.900</div>
+<<<<<<< HEAD
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20la%20Pulsera%20Bolitas%20Acero%20Quirurgico" target="_blank">Pedir por WhatsApp</a>
+=======
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Pulsera%20Bolitas%20acq" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
         <div class="tarjeta">
           <img src="imagenes/wunbi/PULSERA CHAPI ACQ.jpg" alt="Pulsera Chapi">
           <div class="nombre-producto">Pulsera Chapi</div>
           <div class="precio">$9.900</div>
+<<<<<<< HEAD
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20la%20Pulsera%20Chapi" target="_blank">Pedir por WhatsApp</a>
+=======
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Pulsera%20chapi" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
         <div class="tarjeta">
           <img src="imagenes/wunbi/PULSERA INLOVE ACQ.jpg" alt="Pulsera InLove Acero Quirurgico">
           <div class="nombre-producto">Pulsera InLove Acero Quirurgico</div>
           <div class="precio">$9.900</div>
+<<<<<<< HEAD
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20la%20Pulsera%20InLove%20Acero%20Quirurgico" target="_blank">Pedir por WhatsApp</a>
+=======
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Pulsera%20InLove%20acq" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
         <div class="tarjeta">
           <img src="imagenes/wunbi/PULSERA INLOVE DOR.jpg" alt="Pulsera InLove Acero Dorado">
           <div class="nombre-producto">Pulsera InLove Acero Dorado</div>
           <div class="precio">$9.900</div>
+<<<<<<< HEAD
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20la%20Pulsera%20InLove%20Acero%20Dorado" target="_blank">Pedir por WhatsApp</a>
+=======
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Pulsera%20InLove%20dorado" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
         <div class="tarjeta">
           <img src="imagenes/wunbi/PULSERA STAR DOR.jpg" alt="Pulsera Star Acero Dorado">
           <div class="nombre-producto">Pulsera Star Acero Dorado</div>
           <div class="precio">$9.900</div>
+<<<<<<< HEAD
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20la%20Pulsera%20Star%20Acero%20Dorado" target="_blank">Pedir por WhatsApp</a>
+=======
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Pulsera%20Star%20dorado" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
       </div>
@@ -494,6 +595,7 @@
     <section id="brazaletes">
       <h2 class="titulo-seccion">brazaletes</h2>
       <div class="grid-productos">
+<<<<<<< HEAD
 
         <div class="tarjeta">
           <img src="imagenes/wunbi/BRAZAETE MADERA.jpg" alt="Brazalete Madera">
@@ -549,6 +651,35 @@
           <div class="nombre-producto">Brazalete Verde</div>
           <div class="precio">$13.500</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Brazalete%20Verde" target="_blank">Pedir por WhatsApp</a>
+=======
+        
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/BRAZALETE MARRON.jpg" alt="Brazalete marron">
+          <div class="nombre-producto">Brazalete Marron</div>
+          <div class="precio">$13.500</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Brazalete%20marron" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/BRAZALETE NEGRO.jpg" alt="Brazalete negro">
+          <div class="nombre-producto">Brazalete Negro</div>
+          <div class="precio">$13.500</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Brazalete%20negro" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/BRAZALETE ROJO.jpg" alt="Brazalete rojo">
+          <div class="nombre-producto">Brazalete Rojo</div>
+          <div class="precio">$13.500</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Brazalete%20rojo" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/BRAZALETE VERDE.jpg" alt="Brazalete verde">
+          <div class="nombre-producto">Brazalete Verde</div>
+          <div class="precio">$13.500</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Brazalete%20verde" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
       </div>
@@ -560,6 +691,7 @@
       <div class="grid-productos">
 
         <div class="tarjeta">
+<<<<<<< HEAD
           <img src="imagenes/wunbi/COLLAR BOLITAS ACQ.jpg" alt="Collar Bolitas - Acero Quirurgico">
           <div class="nombre-producto">Collar Bolitas - Acero Quirurgico</div>
           <div class="precio">$13.500</div>
@@ -634,6 +766,68 @@
           <div class="nombre-producto">Collar Cruz Acero</div>
           <div class="precio">$15.900</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Collar%20Cruz%20Acero" target="_blank">Pedir por WhatsApp</a>
+=======
+          <img src="imagenes/wunbi/COLLAR BOLITAS ACQ.jpg" alt="Collar Bolitas">
+          <div class="nombre-producto">Collar Bolitas - Acero Quirurgico</div>
+          <div class="precio">$12.500</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20bolitas%20acq" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/COLLAR BOLITAS DOR.jpg" alt="Collar Bolitas">
+          <div class="nombre-producto">Collar Bolitas - Acero Dorado</div>
+          <div class="precio">$12.500</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20bolitas%20dorado" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/COLLAR SNAKE DOR.jpg" alt="Collar Snake">
+          <div class="nombre-producto">Collar Snake - Acero Dorado</div>
+          <div class="precio">$12.500</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20snake%20dor" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/GAMUZA HORSE.jpg" alt="Gamuza horse">
+          <div class="nombre-producto">Collar Gamuza Horse</div>
+          <div class="precio">$15.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20gamuza%20horse" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/GAMUZA SOL.jpg" alt="Gamuza Sol">
+          <div class="nombre-producto">Collar Gamuza Sol</div>
+          <div class="precio">$15.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20gamuza%20Sol" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/GAMUZA SUNSET.jpg" alt="Gamuza SUNSET">
+          <div class="nombre-producto">Collar Gamuza Sunset</div>
+          <div class="precio">$15.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20gamuza%20Sunset" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/GAMUZA LONGSILVER.jpg" alt="Gamuza LONGSILVER">
+          <div class="nombre-producto">Collar Gamuza LongSilver</div>
+          <div class="precio">$15.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20gamuza%20LongSilver" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/GAMUZA LONGWHITE.jpg" alt="Gamuza LONGWHITE">
+          <div class="nombre-producto">Collar Gamuza LongWhite</div>
+          <div class="precio">$15.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20gamuza%20LongWhite" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/ROSARIO ACQ.jpg" alt="Rosario">
+          <div class="nombre-producto">Rosario San Benito Acero Quirurgico</div>
+          <div class="precio">$15.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Rosario" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
       </div>
@@ -645,6 +839,7 @@
       <div class="grid-productos">
 
         <div class="tarjeta">
+<<<<<<< HEAD
           <img src="imagenes/wunbi/CINTO SILVER.jpg" alt="Cinturon Silver">
           <div class="nombre-producto">Cinturon Silver</div>
           <div class="precio">$26.100</div>
@@ -663,6 +858,26 @@
           <div class="nombre-producto">Cinturon Wild</div>
           <div class="precio">$26.100</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20Cinturon%20Wild" target="_blank">Pedir por WhatsApp</a>
+=======
+          <img src="imagenes/wunbi/CINTO SILVER.jpg" alt="cinto silver">
+          <div class="nombre-producto">Cinturon Silver</div>
+          <div class="precio">$25.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20cinturon%20Silver" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/CINTO SUN.jpg" alt="cinto sun">
+          <div class="nombre-producto">Cinturon Sun</div>
+          <div class="precio">$25.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20cinturon%20Sun" target="_blank">Pedir por WhatsApp</a>
+        </div>
+
+        <div class="tarjeta">
+          <img src="imagenes/wunbi/CINTO WILD.jpg" alt="cinto wild">
+          <div class="nombre-producto">Cinturon Wild</div>
+          <div class="precio">$25.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20collar%20cinturon%20Wild" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
       </div>
@@ -674,10 +889,17 @@
       <div class="grid-productos">
 
         <div class="tarjeta">
+<<<<<<< HEAD
           <img src="imagenes/wunbi/ARITOS ACQ.jpg" alt="Aritos Acero Quirurgico/Dorado">
           <div class="nombre-producto">Aritos Acero Quirurgico/Dorado</div>
           <div class="precio">$8.000</div>
           <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20los%20Aritos%20Acero%20Quirurgico%2FDorado" target="_blank">Pedir por WhatsApp</a>
+=======
+          <img src="imagenes/wunbi/ARITOS ACQ.jpg" alt="Aritos acq">
+          <div class="nombre-producto">Aritos Acero Quirurgico/Dorado</div>
+          <div class="precio">$8.000</div>
+          <a class="btn-ws" href="https://wa.me/5491166502734?text=Hola%20wunbi!%20Quiero%20el%20aritos" target="_blank">Pedir por WhatsApp</a>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
         </div>
 
       </div>
@@ -717,4 +939,8 @@
   </script>
 
 </body>
+<<<<<<< HEAD
 </html>
+=======
+</html>
+>>>>>>> c39be73bcabbc5cf3c01aa7d0906ce114825d908
