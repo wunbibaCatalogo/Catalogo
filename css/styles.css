@@ -1961,4 +1961,24 @@ footer {
   .p-row {
     flex-wrap: wrap;
   }
+  
+  /* Hero en una sola columna al mover la tarjeta de IG abajo */
+  .hero__grid--single {
+    grid-template-columns: 1fr;
+    max-width: 760px;
+  }
+
+  .hero__grid--single .hero__lead {
+    max-width: 560px;
+  }
+
+  /* Sección de la tarjeta de Instagram debajo del catálogo */
+  .ig-feature {
+    padding: 0 0 110px;
+  }
+  
+  .ig-feature .ig {
+    max-width: 540px;
+    margin: 0 auto;
+  }
 }
